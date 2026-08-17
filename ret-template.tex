@@ -1,0 +1,167 @@
+
+% Template LaTeX - Revista de Engenharia e Tecnologia (RET)
+% ISSN 2176-7270
+% Adaptado do template da Iberoamerican Journal of Applied Computing (IJAC)
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage[a4paper,left=2.5cm,right=2.5cm,top=3.0cm,bottom=3.0cm]{geometry}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\usepackage{times}
+\usepackage{xcolor}
+\definecolor{retmaroon}{RGB}{120,10,15}
+
+% --- Cabecalho / rodape (regra fina + nome do periodico + numero de pagina) -
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyhead[L]{\color{retmaroon}\bfseries\itshape\small Revista de Engenharia e Tecnologia}
+\fancyhead[R]{\color{retmaroon}\bfseries\itshape\small ISSN 2176-7270}
+\renewcommand{\headrule}{{\color{retmaroon}\hrule height 0.7pt}}
+\fancyfoot[L]{\color{retmaroon}\bfseries\itshape V.18, N\textsuperscript{o}.1, 2026}
+\fancyfoot[R]{\color{retmaroon}\bfseries\itshape P\'agina \thepage}
+\renewcommand{\footrule}{{\color{retmaroon}\hrule height 0.7pt}\vspace{2pt}}
+
+
+% --- Titulo / secoes: negrito, recuadas (nao centralizadas) ----------------
+\usepackage{titlesec}
+\titleformat{\section}{\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{1.25cm}{1.4em}{0.7em}
+\titlespacing*{\subsection}{1.25cm}{1.1em}{0.5em}
+
+
+% --- Figuras e tabelas -------------------------------------------------------
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{caption}
+\captionsetup[figure]{labelsep=endash,justification=centering,font=small,position=bottom}
+\captionsetup[table]{labelsep=endash,justification=centering,font=small,position=bottom}
+\usepackage{booktabs}
+
+
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue}
+
+
+% --- Paragrafos: sem recuo de primeira linha, com espaco entre paragrafos --
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.8em}
+
+% --- Referencias no padrao ABNT (autor-data) --------------------------------
+% Base .bib gerenciada pelo JabRef; edite ret-refs.bib para adicionar/editar
+% referencias e cite pela chave, ex: \cite{costa2021}.
+\usepackage[alf,abnt-etal-cite=2,abnt-etal-list=99,abnt-etal-text=it]{abntex2cite}
+
+% --- Nomes fixos em portugues (independente do babel) -----------------------
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabela}
+\renewcommand{\refname}{Refer\^encias}
+
+\begin{document}
+
+
+\begin{center}
+  {\large\bfseries \MakeUppercase{T\'itulo do Artigo em Portugu\^es, Podendo Ocupar Duas ou Tr\^es Linhas}}
+\end{center}
+
+\vspace{0.8em}
+
+\begin{center}
+  Nome Sobrenome (INSTITUI\c{C}\~AO) E-mail: autor1@instituicao.br \\
+  Segundo Autor (INSTITUI\c{C}\~AO) E-mail: autor2@instituicao.br \\
+  Terceiro Autor (INSTITUI\c{C}\~AO) E-mail: autor3@instituicao.br
+\end{center}
+
+\vspace{1.0em}
+
+\noindent\textbf{Resumo:} Texto do resumo em portugues, em paragrafo unico,
+justificado, tipicamente entre 150 e 250 palavras, descrevendo o problema
+abordado, o metodo empregado, os principais resultados e a conclusao do
+trabalho.
+
+\vspace{0.6em}
+\noindent\textbf{Palavras-chave:} palavra-chave 1, palavra-chave 2, palavra-chave 3, palavra-chave 4.
+
+\vspace{1.2em}
+
+\begin{center}
+  {\bfseries \MakeUppercase{Article Title in English, Matching the Portuguese Version}}
+\end{center}
+
+\vspace{0.8em}
+
+\noindent\textbf{Abstract:} English translation of the abstract, single
+paragraph, justified, describing the problem, the method, the main results
+and the conclusion of the study.
+
+\vspace{0.6em}
+\noindent\textbf{Keywords:} keyword 1, keyword 2, keyword 3, keyword 4.
+
+\vspace{1.2em}
+
+
+\section{Introdu\c{c}\~ao}
+
+Texto de introdu\c{c}ao, apresentando o contexto do problema, sua
+relevancia e citando trabalhos relacionados \cite{costa2021,goodfellow2015}.
+
+Objetivo geral do trabalho e, se aplicavel, os objetivos especificos.
+
+\section{M\'etodos}
+
+Descri\c{c}\~ao da metodologia, dos materiais, dos dados e/ou do
+equipamento utilizado.
+
+\subsection{Subse\c{c}\~ao do M\'etodo}
+
+Detalhamento de uma etapa especifica da metodologia, com citacoes quando
+necessario \cite{silva2021}.
+
+\begin{figure}[htb]
+  \centering
+  \includegraphics[width=0.6\linewidth]{figures/fig1}
+  \caption{Descri\c{c}\~ao da figura, explicando o que est\'a sendo mostrado.}
+  \label{fig:exemplo}
+\end{figure}
+
+\section{Resultados e Discuss\~ao}
+
+Apresenta\c{c}\~ao e discuss\~ao dos resultados obtidos, com refer\^encia
+\`as tabelas e figuras correspondentes (Tabela~\ref{tab:exemplo}).
+
+\begin{table}[htb]
+  \centering
+  \begin{tabular}{lcccc}
+    \toprule
+    \textbf{Erros} & \textbf{P} & \textbf{X} & \textbf{S} & \textbf{M\'edia} \\
+    \midrule
+    MAPE & 5,92 & 0,24 & 4,18 & 3,45 \\
+    MSE  & 102,27 & 0,11 & 71,01 & 57,80 \\
+    RMSE & 10,11 & 0,33 & 8,43 & 6,29 \\
+    R\textsuperscript{2} & 0,95 & 0,97 & 0,99 & 0,97 \\
+    \bottomrule
+  \end{tabular}
+  \caption{T\'itulo da tabela, descrevendo os dados apresentados.}
+  \label{tab:exemplo}
+\end{table}
+
+\section{Conclus\~ao}
+
+Sintese das principais contribuicoes do trabalho, das limitacoes
+identificadas e de sugestoes para trabalhos futuros.
+
+\section*{Agradecimentos}
+
+Texto opcional de agradecimento a orgaos de fomento, colaboradores ou
+instituicoes parceiras.
+
+\bibliography{ret-refs}
+
+\end{document}
